@@ -16,6 +16,10 @@ kubectl delete -f NAMEFILE
 kubectl apply -f NAMEFILE
 
 
+
+
+
+
 Ex:
 
 kubectl create -f ingress.yml
