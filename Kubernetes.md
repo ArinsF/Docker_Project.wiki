@@ -17,4 +17,5 @@ kubectl apply -f NAMEFILE
 
 
 Ex:
+
 kubectl create -f ingress.yml
