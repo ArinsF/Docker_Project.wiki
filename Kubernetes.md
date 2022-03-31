@@ -1,4 +1,4 @@
-Nginx Ingress
+## **Nginx Ingress**
 
 kubectl create namespace <NAMESPACE>
 
